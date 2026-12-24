@@ -84,7 +84,7 @@ SHELL ["/bin/bash", "--login", "-c"]
 # Create a python Docker container for running the app with gunicorn and whitenoise
 # Pinned by digest so Dependabot raises a PR whenever Debian republishes the tag
 # (i.e. security updates). Bump the codename manually before it reaches EOL.
-FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS iasc
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS iasc
 LABEL org.opencontainers.image.authors="Samantha Finnigan <samantha.finnigan@durham.ac.uk>, ARC Durham University"
 WORKDIR /app
 
